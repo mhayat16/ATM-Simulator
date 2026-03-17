@@ -16,7 +16,7 @@ public class project{
         int pin=scan.nextInt();
         if (pass==pin){
         System.out.println("###############################");
-        System.out.println("Menue");
+        System.out.println("Menu");
         System.out.println("###############################");
         }else{
         System.out.println("Invalid Password");

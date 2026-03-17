@@ -16,7 +16,7 @@ A simple and interactive **Java program** that simulates the basic functionaliti
 
 Here’s a screenshot of the ATM Simulator in action. You can see the menu options and how the program interacts with the user:
 
-![ATM Simulator Output](images/atm_output.png)
+![ATM Simulator Output](images/atm_result.jpg)
 
 - **Check Balance:** View the current account balance.  
 - **Deposit:** Add money to your account.  
